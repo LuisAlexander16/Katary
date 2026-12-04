@@ -12,11 +12,12 @@ public class ItemStore
 
     public ItemStore()
     {
-        // 👉 PASO .NET: reemplaza estos datos de ejemplo por los de TU idea.
-        Seed(new Item(0, "Café Nariño 500 g", "Notas a panela y cítricos, tostión media.", "Café", 42000));
-        Seed(new Item(0, "Café Huila 250 g", "Dulce, cuerpo medio, ideal para método V60.", "Café", 28000));
-        Seed(new Item(0, "Prensa francesa", "Cafetera de 600 ml en vidrio y acero.", "Accesorios", 89000));
-        Seed(new Item(0, "Molino manual", "Molienda ajustable en cerámica.", "Accesorios", 120000));
+        // Datos de ejemplo de Katary Fitness: rutinas y clases de entrenamiento.
+        Seed(new Item(0, "Full body con mancuernas", "Rutina de cuerpo completo para empezar con técnica y fuerza base.", "Fuerza", 25000, "principiante"));
+        Seed(new Item(0, "Cardio HIIT 20 min", "Intervalos de alta intensidad para mejorar resistencia y quemar grasa.", "Cardio", 18000, "intermedio"));
+        Seed(new Item(0, "Yoga para principiantes", "Posturas básicas, respiración y estiramiento para soltar el cuerpo.", "Yoga", 20000, "principiante"));
+        Seed(new Item(0, "Fuerza tren superior", "Trabajo de pecho, espalda y hombros con progresión de cargas.", "Fuerza", 30000, "intermedio"));
+        Seed(new Item(0, "Rutina avanzada de piernas", "Sentadillas, peso muerto y accesorios para fuerza máxima de piernas.", "Fuerza", 35000, "avanzado"));
     }
 
     public IEnumerable<Item> GetAll() => _items.Values.OrderBy(i => i.Id);

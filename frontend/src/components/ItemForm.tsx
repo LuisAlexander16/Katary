@@ -2,7 +2,9 @@ import { useState, type FormEvent } from "react";
 import { api } from "../api";
 import type { NewItem } from "../types";
 
-const empty: NewItem = { name: "", description: "", category: "", price: 0 };
+const empty: NewItem = { name: "", description: "", category: "", price: 0, level: "principiante" };
+
+const levels = ["principiante", "intermedio", "avanzado"];
 
 export function ItemForm({ onCreated }: { onCreated: () => void }) {
   const [form, setForm] = useState<NewItem>(empty);
@@ -34,6 +36,13 @@ export function ItemForm({ onCreated }: { onCreated: () => void }) {
         value={form.price || ""}
         onChange={(e) => setForm({ ...form, price: Number(e.target.value) })}
       />
+      <select value={form.level} onChange={(e) => setForm({ ...form, level: e.target.value })}>
+        {levels.map((level) => (
+          <option key={level} value={level}>
+            {level}
+          </option>
+        ))}
+      </select>
       <button className="primary" disabled={saving}>
         {saving ? "Guardando…" : "Guardar"}
       </button>

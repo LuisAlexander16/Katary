@@ -1,8 +1,8 @@
 // 👉 PASO React: ponle la marca de TU proyecto.
 export const config = {
-  brandName: "Café Andino",
-  tagline: "Café de especialidad colombiano, directo de la finca a tu taza.",
-  accentColor: "#f28d27",
-  itemsTitle: "Nuestros productos",
-  agentName: "Lua",
+  brandName: "Katary Fitness",
+  tagline: "Tu rutina, paso a paso.",
+  accentColor: "#2563EB",
+  itemsTitle: "Rutinas y clases",
+  agentName: "Coach",
 };
